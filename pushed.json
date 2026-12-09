@@ -1,12 +1,4 @@
 {
-  "https://news.ltn.com.tw/news/politics/breakingnews/5663602": "蔣萬安宣傳耶誕跨年竟用2016蔡英文專屬音樂 網轟：連進場曲都要偷",
-  "https://www.ettoday.net/news/20261205/3283754.htm": "日本人搭台灣夜間巴士全車16人　見票價驚喊：怎麼賺錢？",
-  "https://www.ettoday.net/news/20261205/3282765.htm": "氣象署揭台北12月高溫逾30度原因　上次為2018年",
-  "https://www.ettoday.net/news/20261205/3283753.htm": "黃仁勳「閉門作證」提台灣！　逐字稿曝：赴台40次、未見政府領袖",
-  "https://www.ettoday.net/news/20261205/3283741.htm": "「台灣客運」讓日本人驚艷直呼神！　網友感嘆：且搭且珍惜",
-  "https://www.ettoday.net/news/20261205/3283739.htm": "林瑞圖子接棒：6歲險被綁架　昔打扁弊案從友變敵",
-  "https://star.ettoday.net/news/3283672": "相隔4年再來台！「愛爾蘭情歌詩人」戴米恩萊斯3月開唱　搶票時間公開",
-  "https://www.ettoday.net/news/20261205/3283733.htm": "台灣好市多「1熟食區商品」紅到國外！　網友超羨慕",
   "https://www.ettoday.net/news/20261205/3283732.htm": "秦慧珠意外爆「羅智強打沈伯洋」原因：沒播出去吧　苗博雅補槍",
   "https://news.nextapple.com/politics/20261205/628255A94DD911DE39E0EFDBD47CF6C6": "要盧秀燕選立委綁住她　秦慧珠大白話：這什麼內鬥提案",
   "https://news.ltn.com.tw/news/politics/breakingnews/5663625": "蔣萬安宣傳耶誕跨年竟用蔡英文專屬音樂 北市府道歉：廠商誤用",
@@ -989,7 +981,7 @@
   "https://udn.com/news/story/12806/9929805": "空頭確定？美國為救美元收割全球…陳嘉偉：台股無量下跌像鈍刀割肉不斷放血",
   "https://udn.com/news/story/7321/9929791": "賤價芥花油冒充義大利橄欖油 融琦國際罰3200萬負責人判4年8月",
   "https://news.ltn.com.tw/news/life/breakingnews/5667807": "營養午餐又出包？議員爆：供應北市9校廠商疑有老鼠屎、包裝遭啃咬",
-  "https://news.nextapple.com/local/20261209/5E546E6A905FB7E941E1BA13E82C1381": "民進黨前立委陳歐珀涉貪一審判16年　二審首開庭！他力拚翻盤",
+  "https://news.nextapple.com/local/20261209/5E546E6A905FB7E941E1BA13E82C1381": "民進黨前立委陳歐珀涉貪一審判16年　他二審不認涉貪！僅認偽文",
   "https://udn.com/news/story/6656/9929871": "【重磅快評】沈伯洋刑法課拿馬前總統當犯罪範例 溫暖人設破功？",
   "https://udn.com/news/story/125082/9929859": "國民黨台北市黨部主委戴錫欽選後請辭「以示負責」 12月11日起生效",
   "https://udn.com/news/story/7321/9929848": "向SOGO百貨收水肥濫倒 衛生工程3業者依廢棄物清理法判刑",
@@ -998,5 +990,13 @@
   "https://news.ltn.com.tw/news/politics/breakingnews/5667826": "請辭國民黨北市黨部主委 戴錫欽：階段性任務完成",
   "https://news.nextapple.com/life/20261209/2EB7FA3F82279102B25492DCEBD7C5C8": "台北車站新公告「禁止坐躺臥」！擺放私人器具最高罰7500元",
   "https://udn.com/news/story/7239/9929893": "遠銀發行2027月曆《寶島橋紀行》 呼應銀行串連資源的角色精神",
-  "https://udn.com/news/story/11091/9929871": "【重磅快評】沈伯洋刑法課拿馬前總統當犯罪範例 溫暖人設破功？"
+  "https://udn.com/news/story/11091/9929871": "【重磅快評】沈伯洋刑法課拿馬前總統當犯罪範例 溫暖人設破功？",
+  "https://news.ltn.com.tw/news/politics/breakingnews/5667829": "國台辦罵「鼓吹認知戰、偽君子」 沈伯洋：共產黨在自我介紹",
+  "https://news.ltn.com.tw/news/politics/breakingnews/5667863": "沈伯洋直播收200萬抖內！吳欣岱建議修法  喊話藍白拿出魄力不要口水",
+  "https://news.ltn.com.tw/news/politics/breakingnews/5667896": "北市議長之爭開打！綠營2資深議員角逐 不排除在野陣營合作",
+  "https://news.ltn.com.tw/news/life/breakingnews/5667815": "北市大附小營養午餐供應商爆「安鼠之亂」 教育局回應了",
+  "https://udn.com/news/story/6656/9930032": "雙城論壇上海台辦正副主任均遭封殺 蔣萬安無奈：我們也只能接受",
+  "https://udn.com/news/story/7314/9928890": "新北110全國首創AI秒接！戰情中心化身治安大腦 跨域整合提升維安效能",
+  "https://udn.com/news/story/7239/9929967": "新台幣貶破33元 挫3.7分收33.016元",
+  "https://udn.com/news/story/6885/9929842": "營養午餐爆鼠糞疑雲 新北食品致歉：素肉塊整批銷毀、坦承庫房有異狀"
 }
